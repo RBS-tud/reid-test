@@ -1,6 +1,7 @@
 # Reid's Originals
 
 `A randome assortment of writings and muses from this guy right here`
+right-o
 
 ## Contributors
 - Reiders
